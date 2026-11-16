@@ -1,6 +1,6 @@
 {
   "datasetName": "dataset-srj29-ddr3-bga-pairs",
-  "validatedAt": "2026-08-17T21:59:44.756Z",
+  "validatedAt": "2026-11-16T14:16:46.665Z",
   "referenceCount": 21,
   "totalReferenceEndpointPairs": 984,
   "totalRoutedEndpointPairs": 353,
@@ -18,7 +18,8 @@
     "source-land-specific trace-channel and dogbone-via clearance",
     "18 or more total layers selected from routed pad depth and route count",
     "all package pads and connection endpoints inside the board outline",
-    "every bus and differential-pair constraint references existing nets"
+    "every bus and differential-pair constraint references existing nets",
+    "required pair lengthTolerance and optional traceGap/maxUncoupledLength are finite non-negative numbers"
   ],
   "sources": [
     {
@@ -249,7 +250,7 @@
       "sourcePath": "index.circuit.tsx",
       "sourceUrl": "https://tscircuit.com/0hmX/am62l-lpddr4-breakout-repro",
       "connectionMapFile": "reference/sample021-am62l-lpddr4-breakout-repro.json",
-      "connectionMapFileSha256": "bebba72b1109f2881e22d4cf31271a03eba908eeec66febb2644a7c3bb889fe6",
+      "connectionMapFileSha256": "052d8e326021f0e9af4cc297dccf76b251d1568936505f0fccf392e48d31e437",
       "endpointMapSha256": "ee839c3284c313f4d30b7e003359d56107c4c86e6d0ec82d74742cf818e04fc0"
     }
   ],

@@ -1,0 +1,60 @@
+{
+  "packageName": "@tsci/0hmX.am62l-lpddr4-breakout-repro",
+  "packageVersion": "1.0.5",
+  "packageReleaseId": "ae4b14af-1e3c-42b9-992a-f96b59a8890f",
+  "coreVersion": "0.0.2395",
+  "coreGitHead": "985f26701eb6998f107a58575d847ae22146a7e0",
+  "tscircuitVersion": "0.0.3199",
+  "propsVersion": "0.0.732",
+  "bunVersion": "1.4.3",
+  "captureEvent": "autorouting:start",
+  "captureStage": "first native routing input, before any routing algorithm runs",
+  "capturedSrjFile": "reference/exports/sample021-core-0.0.2395.srj.json",
+  "capturedSrjSha256": "8d105bdfcc7112c95183e254190dc15631b027d5bb38f9baa6b975ba55a67532",
+  "sourceFiles": [
+    {
+      "path": "index.circuit.tsx",
+      "sha256": "9ec683a93aa3d2f60ce32e580b37232a51f554f243e6706f37190e086cd33e6a"
+    },
+    {
+      "path": "ddr-connections.ts",
+      "sha256": "cfbe61b3c145d29b167c047aa7fb50953532b8688613448e4f7c8817820da196"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "32226b26f2d3e3cd61719cc6dc43f87bf959d7b987af82e5ee6e5f8918748b22"
+    },
+    {
+      "path": "tscircuit.config.json",
+      "sha256": "3db0712ae385f20070569117980495b4a85aeef77bad67719d0369ea02b6dd33"
+    },
+    {
+      "path": "package.json",
+      "sha256": "ce0aa13e0696fdb3522c8ad343bb40768ec8fd61622ce3b4d7ba265fb1a82e33"
+    },
+    {
+      "path": "bun.lock",
+      "sha256": "e75fc8f98d0ed2c3ce50ff3feb4a806b52ceb1603becb8c59d69ecccb8654ebe"
+    },
+    {
+      "path": "RESULTS.md",
+      "sha256": "8eafb4f86ab0af2104fb9eeb646b50f244a882b39a244f23d02ba2da5555cf79"
+    }
+  ],
+  "sourceComponents": [
+    {
+      "name": "@tsci/tscircuit.ti",
+      "version": "1.0.100",
+      "integrity": "sha512-oikndMlBBxKIbdSDmARhRaZKKkWjfx1CDijXvcOlj8QNQ44FDwGfETjKtsK48BKl/El8FWu8lEWReHMvXREgXg=="
+    },
+    {
+      "name": "@tsci/0hmX.mt53e1g16d1zw-footprint",
+      "version": "1.0.2",
+      "integrity": "sha512-js/ryINdFu4PX5rm9RZz9xqtExuvT0rxdfD0k+Nra+im82G9oU3I50zjkASDs5Nm5Gr4QgzA/FFzkblqMPer9g=="
+    }
+  ],
+  "originalCoreVersion": "0.0.1685",
+  "originalCoreResult": "No autorouting:start input emitted. Subcircuit connectivity map key \"AM62L_LPDDR4_BREAKOUT_REPRO_connectivity_net18\" matches multiple SRJ connections for differential pair \"DQS0_PAIR\".",
+  "constraintOrigin": "The published TSX omits maxLengthSkew, pcbTraceGap and maxUncoupledLength on all three pairs. Core defaults maxLengthSkew to SRJ lengthTolerance 0.1 mm; no optional limits are emitted.",
+  "scope": "Only pair constraints are imported. Native breakout geometry and runtime changes do not replace the dataset geometry, stackup, connections, buses or routing rules."
+}

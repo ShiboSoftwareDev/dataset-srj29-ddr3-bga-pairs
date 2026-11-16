@@ -1,0 +1,19 @@
+name: Validate dataset
+
+on: [push, pull_request]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.4.3
+      - run: bun install --frozen-lockfile
+      - run: npm test
+      - run: npm run build
+      - run: git diff --exit-code -- samples snapshots previews index.js index.d.ts manifest.json CONNECTION_MAP.md CONNECTION_MAPS.md

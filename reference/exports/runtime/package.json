@@ -1,0 +1,19 @@
+{
+  "name": "sample021-core-export",
+  "version": "1.0.5",
+  "description": "Automatic two-stage BGA breakout and global-routing failure reproduction for AM62L32 and LPDDR4",
+  "author": "0hmX",
+  "type": "module",
+  "devDependencies": {
+    "@tsci/0hmX.mt53e1g16d1zw-footprint": "https://registry-api.tscircuit.com/package_files/download?package_name=0hmx%2Fmt53e1g16d1zw-footprint&package_file_id=d6a4f289-d3ff-442d-beef-c6c51bf68332&package_release_version=1.0.2&file_path=dist%2Fpackage.tgz",
+    "@tsci/tscircuit.ti": "https://registry-api.tscircuit.com/package_files/download?package_name=tscircuit%2Fti&package_file_id=e7506436-b45d-4d15-a8fc-9095c34cde18&package_release_version=1.0.100&file_path=dist%2Fpackage.tgz",
+    "@tscircuit/core": "0.0.2395",
+    "@types/bun": "1.3.14",
+    "@types/react": "^19.2.18",
+    "tscircuit": "0.0.3199",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "@tscircuit/core": "0.0.2395"
+  }
+}

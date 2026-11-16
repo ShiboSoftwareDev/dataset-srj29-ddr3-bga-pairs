@@ -3,6 +3,7 @@ import { createRequire } from "node:module"
 import { readFile, readdir, writeFile } from "node:fs/promises"
 import path from "node:path"
 import { fileURLToPath } from "node:url"
+import { validateDifferentialPairs } from "./validate-differential-pairs.mjs"
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..")
 const samplesDir = path.join(repoRoot, "samples")
@@ -63,6 +64,7 @@ const report = {
     "18 or more total layers selected from routed pad depth and route count",
     "all package pads and connection endpoints inside the board outline",
     "every bus and differential-pair constraint references existing nets",
+    "required pair lengthTolerance and optional traceGap/maxUncoupledLength are finite non-negative numbers",
   ],
   sources: [],
   samples: [],
@@ -220,10 +222,7 @@ for (const [index, file] of sampleFiles.entries()) {
   }
 
   const connectionNames = new Set(sample.connections.map((connection) => connection.name))
-  for (const pair of sample.differentialPairs ?? []) {
-    assert(pair.connectionNames.length === 2, `${file}: malformed differential pair`)
-    assert(pair.connectionNames.every((name) => connectionNames.has(name)), `${file}: differential pair references missing net`)
-  }
+  validateDifferentialPairs(sample.differentialPairs, connectionNames, file)
   assert(sample.differentialPairs.length >= 1, `${file}: no DQS/clock differential pair metadata`)
   for (const bus of sample.buses ?? []) {
     assert(bus.connectionNames.length > 0 && bus.connectionNames.every((name) => connectionNames.has(name)), `${file}: invalid bus ${bus.busId}`)

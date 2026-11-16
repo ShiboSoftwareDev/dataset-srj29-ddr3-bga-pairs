@@ -7183,21 +7183,24 @@
       "connectionNames": [
         "DQS0",
         "DQS0_n"
-      ]
+      ],
+      "lengthTolerance": 0.1
     },
     {
       "name": "DQS1_PAIR",
       "connectionNames": [
         "DQS1",
         "DQS1_n"
-      ]
+      ],
+      "lengthTolerance": 0.1
     },
     {
       "name": "CK0_PAIR",
       "connectionNames": [
         "CK0",
         "CK0_n"
-      ]
+      ],
+      "lengthTolerance": 0.1
     }
   ],
   "endpointMapSha256": "ee839c3284c313f4d30b7e003359d56107c4c86e6d0ec82d74742cf818e04fc0"

@@ -15764,21 +15764,24 @@
       "connectionNames": [
         "DQS0",
         "DQS0_n"
-      ]
+      ],
+      "lengthTolerance": 0.1
     },
     {
       "name": "DQS1_PAIR",
       "connectionNames": [
         "DQS1",
         "DQS1_n"
-      ]
+      ],
+      "lengthTolerance": 0.1
     },
     {
       "name": "CK0_PAIR",
       "connectionNames": [
         "CK0",
         "CK0_n"
-      ]
+      ],
+      "lengthTolerance": 0.1
     }
   ],
   "bounds": {
