@@ -494,10 +494,7 @@ function createPublishedReproSample(index, mapRecord) {
     obstacles,
     connections,
     buses: map.buses,
-    differentialPairs: map.differentialPairs.map((pair) => ({
-      ...pair,
-      connectionNames: [...pair.connectionNames],
-    })),
+    differentialPairs: map.differentialPairs,
     bounds,
     outline,
     metadata: {
